@@ -2,7 +2,7 @@
 
 # 折纸音阶 · Origami Scale
 
-[English](README.md)
+[English](README.md) · [日本語](README.ja.md)
 
 用一张 A4 纸折出来的音阶。每对折一次，纸的长边缩为 1/√2，音就向底音靠近一步。
 
@@ -47,7 +47,7 @@
 | 曲名 | English | 时长 | 文件 |
 |---|---|---|---|
 | 失重 | Weightless | 2:13 | [weightless.mp3](audio/weightless.mp3) |
-| 纸团子 | Paper Dumpling | 2:03 | [paper-dumpling.mp3](audio/paper-dumpling.mp3) |
+| 纸团子 | Paper Mochi | 2:03 | [paper-mochi.mp3](audio/paper-mochi.mp3) |
 | 阿兹特克日落 | Aztec Sunset | 2:22 | [aztec-sunset.mp3](audio/aztec-sunset.mp3) |
 | 折跳 | Fold and Jump | 1:08 | [fold-and-jump.mp3](audio/fold-and-jump.mp3) |
 | 折跳 - 2 | Fold and Jump 2 | 1:26 | [fold-and-jump-2.mp3](audio/fold-and-jump-2.mp3) |

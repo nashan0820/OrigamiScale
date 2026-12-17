@@ -2,7 +2,7 @@
 
 # Origami Scale · 折纸音阶
 
-[中文说明](README.zh-CN.md)
+[中文说明](README.zh-CN.md) · [日本語](README.ja.md)
 
 A musical scale made by folding a sheet of A4 paper. Each fold shortens the sheet to 1/√2 of its length, and the note moves one step closer to the root.
 
@@ -47,7 +47,7 @@ Load the `.scl` and the `.kbm` with the same name. The `.scl` holds the interval
 | Title | 中文 | Length | File |
 |---|---|---|---|
 | Weightless | 失重 | 2:13 | [weightless.mp3](audio/weightless.mp3) |
-| Paper Dumpling | 纸团子 | 2:03 | [paper-dumpling.mp3](audio/paper-dumpling.mp3) |
+| Paper Mochi | 纸团子 | 2:03 | [paper-mochi.mp3](audio/paper-mochi.mp3) |
 | Aztec Sunset | 阿兹特克日落 | 2:22 | [aztec-sunset.mp3](audio/aztec-sunset.mp3) |
 | Fold and Jump | 折跳 | 1:08 | [fold-and-jump.mp3](audio/fold-and-jump.mp3) |
 | Fold and Jump 2 | 折跳 - 2 | 1:26 | [fold-and-jump-2.mp3](audio/fold-and-jump-2.mp3) |
