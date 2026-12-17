@@ -4,6 +4,8 @@
 
 [中文说明](README.zh-CN.md) · [日本語](README.ja.md)
 
+[![DOI](https://zenodo.org/badge/github/1499981202.svg)](https://doi.org/10.5281/zenodo.25344604)
+
 A musical scale made by folding a sheet of A4 paper. Each fold shortens the sheet to 1/√2 of its length, and the note moves one step closer to the root.
 
 **pitch = 256 Hz + the paper’s long side** (a full sheet is 512 long, so it sounds at 768 Hz)
@@ -77,7 +79,7 @@ Made with AI assistance.
 
 How to credit:
 
-> Origami Scale (折纸音阶) by Nashan0820, CC BY-SA 4.0, with a link to this project. Say so if you made changes.
+> Origami Scale (折纸音阶) by Nashan0820, CC BY-SA 4.0, DOI [10.5281/zenodo.25344604](https://doi.org/10.5281/zenodo.25344604). Say so if you made changes.
 
 You do not need permission to compose with the scale. The license covers the files here, not the idea of the tuning, and new music you write with it is yours.
 

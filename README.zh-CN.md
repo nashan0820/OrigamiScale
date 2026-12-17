@@ -4,6 +4,8 @@
 
 [English](README.md) · [日本語](README.ja.md)
 
+[![DOI](https://zenodo.org/badge/github/1499981202.svg)](https://doi.org/10.5281/zenodo.25344604)
+
 用一张 A4 纸折出来的音阶。每对折一次，纸的长边缩为 1/√2，音就向底音靠近一步。
 
 **音高 = 256 Hz + 纸的长边**（整张纸长 512，所以是 768 Hz）
@@ -77,7 +79,7 @@
 
 署名写法：
 
-> 折纸音阶（Origami Scale），作者 Nashan0820，CC BY-SA 4.0，并附本项目链接。有改动请注明。
+> 折纸音阶（Origami Scale），作者 Nashan0820，CC BY-SA 4.0，DOI [10.5281/zenodo.25344604](https://doi.org/10.5281/zenodo.25344604)。有改动请注明。
 
 用这个音阶作曲不需要许可。协议管的是这里的文件，不是调律这个想法；你用它写的新曲子归你自己。
 
