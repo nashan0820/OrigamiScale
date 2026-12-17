@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the Origami Scale, please cite it as below."
+title: "Origami Scale (折纸音阶)"
+abstract: "A musical scale derived from folding A4 paper: each fold shortens the sheet by 1/√2 and moves the pitch closer to a 256 Hz root."
+type: dataset
+authors:
+  - name: "Nashan0820"
+    email: nashan0820@gmail.com
+version: 1.0.0
+license:
+  - CC-BY-SA-4.0
+  - MIT
+keywords:
+  - microtonal
+  - tuning
+  - musical scale
+  - origami
+  - A4 paper
