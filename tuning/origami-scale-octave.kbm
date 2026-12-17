@@ -1,0 +1,26 @@
+! origami-scale-octave.kbm
+! Keyboard mapping for origami-scale-octave.scl: MIDI key 60 = 256 Hz,
+! and each following key plays the next degree. Repeats at 2/1.
+! Size of the map (the pattern repeats every so many keys)
+8
+! First MIDI key to retune
+0
+! Last MIDI key to retune
+127
+! Middle key, where degree 0 is mapped
+60
+! Reference key for the frequency below
+60
+! Frequency of the reference key (Hz)
+256.000000
+! Scale degree that closes the cycle
+8
+! Mapping
+0
+1
+2
+3
+4
+5
+6
+7
